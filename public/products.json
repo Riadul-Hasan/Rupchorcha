@@ -1,0 +1,454 @@
+[
+  {
+    "id": 1,
+    "slug": "illiyoon-ceramide-ato-concentrate-cream",
+    "name": "Illiyoon Ceramide Ato Concentrate Cream",
+    "brand": "Illiyoon",
+    "category": "HYDRATING MOISTURIZERS",
+    "tags": ["gentle", "dermatologist", "hydration", "vegan"],
+    "price": {
+      "currency": "USD",
+      "current": 24.99,
+      "original": 29.99
+    },
+    "rating": 4.6,
+    "reviewsCount": 20000,
+    "skinType": "Dry & Sensitive",
+    "images": {
+      "primary": "https://m.media-amazon.com/images/I/81example1.jpg",
+      "secondary": "https://m.media-amazon.com/images/I/81example2.jpg",
+      "gallery": [
+        "https://m.media-amazon.com/images/I/81example1.jpg",
+        "https://m.media-amazon.com/images/I/81example2.jpg",
+        "https://m.media-amazon.com/images/I/81example3.jpg",
+        "https://m.media-amazon.com/images/I/81example4.jpg"
+      ]
+    },
+    "description": "A deeply hydrating cream formulated with ceramide capsules to strengthen the skin barrier and provide long-lasting moisture for dry and sensitive skin.",
+    "benefits": [
+      "Deep hydration",
+      "Barrier repair",
+      "Long-lasting moisture",
+      "Fragrance-free"
+    ],
+    "keyIngredients": ["Ceramides", "Glycerin", "Panthenol"],
+    "howToUse": [
+      "Apply on clean skin.",
+      "Use morning and night.",
+      "Suitable for face and body."
+    ],
+    "additionalInfo": {
+      "texture": "Rich cream",
+      "fragranceFree": true,
+      "veganCertified": true,
+      "madeIn": "Korea"
+    }
+  },
+
+  {
+    "id": 2,
+    "slug": "ordinary-niacinamide-10-zinc-1",
+    "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+    "brand": "The Ordinary",
+    "category": "FACE SERUMS",
+    "tags": ["hydration", "dermatologist", "lasting"],
+    "price": {
+      "currency": "USD",
+      "current": 6.0,
+      "original": 12.0
+    },
+    "rating": 4.5,
+    "reviewsCount": 100000,
+    "skinType": "All Skin Types",
+    "images": {
+      "primary": "https://m.media-amazon.com/images/I/71exampleA.jpg",
+      "secondary": "https://m.media-amazon.com/images/I/71exampleB.jpg",
+      "gallery": [
+        "https://m.media-amazon.com/images/I/71exampleA.jpg",
+        "https://m.media-amazon.com/images/I/71exampleB.jpg",
+        "https://m.media-amazon.com/images/I/71exampleC.jpg",
+        "https://m.media-amazon.com/images/I/71exampleD.jpg"
+      ]
+    },
+    "description": "A lightweight serum that helps improve skin texture, balance oil production, and enhance overall radiance.",
+    "benefits": [
+      "Oil control",
+      "Improves skin texture",
+      "Boosts radiance",
+      "Lightweight formula"
+    ],
+    "keyIngredients": ["Niacinamide 10%", "Zinc PCA 1%"],
+    "howToUse": [
+      "Apply a few drops after cleansing.",
+      "Use morning and evening."
+    ],
+    "additionalInfo": {
+      "fragranceFree": true,
+      "alcoholFree": true,
+      "madeIn": "Canada"
+    }
+  },
+
+  {
+    "id": 3,
+    "slug": "laneige-lip-sleeping-mask-berry",
+    "name": "LANEIGE Lip Sleeping Mask (Berry)",
+    "brand": "Laneige",
+    "category": "LIP CARE ESSENTIALS",
+    "tags": ["hydration", "gentle", "vegan"],
+    "price": {
+      "currency": "USD",
+      "current": 24.0,
+      "original": 24.0
+    },
+    "rating": 4.8,
+    "reviewsCount": 50000,
+    "skinType": "All Skin Types",
+    "images": {
+      "primary": "https://m.media-amazon.com/images/I/71example1L.jpg",
+      "secondary": "https://m.media-amazon.com/images/I/71example2L.jpg",
+      "gallery": [
+        "https://m.media-amazon.com/images/I/71example1L.jpg",
+        "https://m.media-amazon.com/images/I/71example2L.jpg",
+        "https://m.media-amazon.com/images/I/71example3L.jpg",
+        "https://m.media-amazon.com/images/I/71example4L.jpg"
+      ]
+    },
+    "description": "An overnight lip treatment enriched with berry antioxidants to deeply nourish and soften lips.",
+    "benefits": [
+      "Deep overnight hydration",
+      "Softens and smooths lips",
+      "Antioxidant-rich"
+    ],
+    "keyIngredients": [
+      "Berry Fruit Complex",
+      "Shea Butter",
+      "Murumuru Seed Butter"
+    ],
+    "howToUse": [
+      "Apply generously before bed.",
+      "Wipe off excess in the morning."
+    ],
+    "additionalInfo": {
+      "texture": "Gel balm",
+      "scent": "Berry",
+      "madeIn": "South Korea"
+    }
+  },
+
+  {
+    "id": 4,
+    "slug": "cerave-hydrating-facial-cleanser",
+    "name": "CeraVe Hydrating Facial Cleanser",
+    "brand": "CeraVe",
+    "category": "MAKEUP REMOVERS",
+    "tags": ["gentle", "dermatologist", "hydration"],
+    "price": {
+      "currency": "USD",
+      "current": 15.99,
+      "original": 19.0
+    },
+    "rating": 4.7,
+    "reviewsCount": 150000,
+    "skinType": "Normal to Dry Skin",
+    "images": {
+      "primary": "https://m.media-amazon.com/images/I/71example1C.jpg",
+      "secondary": "https://m.media-amazon.com/images/I/71example2C.jpg",
+      "gallery": [
+        "https://m.media-amazon.com/images/I/71example1C.jpg",
+        "https://m.media-amazon.com/images/I/71example2C.jpg",
+        "https://m.media-amazon.com/images/I/71example3C.jpg",
+        "https://m.media-amazon.com/images/I/71example4C.jpg"
+      ]
+    },
+    "description": "A gentle, non-foaming cleanser that hydrates while cleansing without disrupting the skin barrier.",
+    "benefits": ["Hydrating cleanse", "Non-drying", "Barrier support"],
+    "keyIngredients": ["Ceramides", "Hyaluronic Acid", "Glycerin"],
+    "howToUse": ["Massage onto wet skin.", "Rinse thoroughly."],
+    "additionalInfo": {
+      "fragranceFree": true,
+      "nonComedogenic": true,
+      "madeIn": "USA"
+    }
+  },
+
+  {
+    "id": 5,
+    "slug": "cosrx-snail-96-mucin-essence",
+    "name": "COSRX Advanced Snail 96 Mucin Power Essence",
+    "brand": "COSRX",
+    "category": "FACE SERUMS",
+    "tags": ["hydration", "anti-aging", "gentle"],
+    "price": {
+      "currency": "USD",
+      "current": 25.0,
+      "original": 30.0
+    },
+    "rating": 4.5,
+    "reviewsCount": 86000,
+    "skinType": "All Skin Types",
+    "images": {
+      "primary": "https://m.media-amazon.com/images/I/71Tf5jhkTbL._SL1500_.jpg",
+      "secondary": "https://m.media-amazon.com/images/I/61MTl1-8GOL._SL1500_.jpg",
+      "gallery": [
+        "https://m.media-amazon.com/images/I/71Tf5jhkTbL._SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/61MTl1-8GOL._SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/61D0P+4jRyL._SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/61e48TsG3AL._SL1500_.jpg"
+      ]
+    },
+    "description": "A lightweight essence formulated with 96% snail mucin to hydrate, repair, and strengthen skin barrier.",
+    "benefits": ["Deep hydration", "Skin repair", "Improves texture"],
+    "keyIngredients": ["Snail Mucin", "Hyaluronic Acid", "Panthenol"],
+    "howToUse": ["Apply after toner.", "Gently pat until absorbed."],
+    "additionalInfo": {
+      "formulation": "Essence",
+      "fragranceFree": true,
+      "madeIn": "South Korea"
+    }
+  },
+
+  {
+    "id": 6,
+    "slug": "dr-althea-345-relief-cream",
+    "name": "Dr.Althea 345 Relief Cream",
+    "brand": "Dr.Althea",
+    "category": "HYDRATING MOISTURIZERS",
+    "tags": ["hydration", "gentle", "dermatologist", "anti-aging"],
+    "price": {
+      "currency": "USD",
+      "current": 26.0,
+      "original": null
+    },
+    "rating": 4.5,
+    "reviewsCount": 2752,
+    "skinType": "All Skin Types",
+    "images": {
+      "primary": "https://m.media-amazon.com/images/I/61exampleDrA1.jpg",
+      "secondary": "https://m.media-amazon.com/images/I/61exampleDrA2.jpg",
+      "gallery": [
+        "https://m.media-amazon.com/images/I/61exampleDrA1.jpg",
+        "https://m.media-amazon.com/images/I/61exampleDrA2.jpg",
+        "https://m.media-amazon.com/images/I/51exampleDrA3.jpg",
+        "https://m.media-amazon.com/images/I/71exampleDrA4.jpg"
+      ]
+    },
+    "description": "A lightweight moisturizer formulated with niacinamide, panthenol, and botanical extracts to soothe irritation, promote barrier recovery, and reduce blemishes while hydrating skin. Designed for daily use on sensitive and blemish-prone skin. Gentle, vegan, and fragrance-free with silky, non-greasy texture. Great as a daily soothing moisturizer and post-acne recovery cream. :contentReference[oaicite:0]{index=0}",
+    "benefits": [
+      "Soothes irritation and redness",
+      "Hydrates and calms blemish-prone skin",
+      "Supports barrier recovery",
+      "Lightweight and non-greasy"
+    ],
+    "keyIngredients": [
+      "Niacinamide",
+      "Panthenol",
+      "Plant Extracts",
+      "Ceramide NP",
+      "Hyaluronic Acid"
+    ],
+    "howToUse": [
+      "Apply to clean skin in the morning and evening.",
+      "Gently massage until absorbed.",
+      "Use after serum and before sunscreen."
+    ],
+    "additionalInfo": {
+      "texture": "Light gel-cream",
+      "fragranceFree": true,
+      "veganCertified": true,
+      "madeIn": "Korea"
+    }
+  },
+
+  {
+    "id": 7,
+    "slug": "skin1004-madagascar-centella-soothing-cream",
+    "name": "SKIN1004 Madagascar Centella Soothing Cream",
+    "brand": "SKIN1004",
+    "category": "HYDRATING MOISTURIZERS",
+    "tags": ["hydration", "gentle", "vegan", "dermatologist"],
+    "price": {
+      "currency": "USD",
+      "current": 22.0,
+      "original": null
+    },
+    "rating": 4.6,
+    "reviewsCount": 256,
+    "skinType": "All Skin Types",
+    "images": {
+      "primary": "https://m.media-amazon.com/images/I/61exampleSK1.jpg",
+      "secondary": "https://m.media-amazon.com/images/I/61exampleSK2.jpg",
+      "gallery": [
+        "https://m.media-amazon.com/images/I/61exampleSK1.jpg",
+        "https://m.media-amazon.com/images/I/61exampleSK2.jpg",
+        "https://m.media-amazon.com/images/I/51exampleSK3.jpg",
+        "https://m.media-amazon.com/images/I/71exampleSK4.jpg"
+      ]
+    },
+    "description": "A lightweight centella-based moisturizer that delivers hydration and calming effects to irritated, dry, or sensitive skin. It’s formulated with organic centella and other gentle ingredients for daily soothing and skin barrier support. Known for absorbing quickly without stickiness and leaving skin soft and supple. :contentReference[oaicite:1]{index=1}",
+    "benefits": [
+      "Hydrates and soothes redness",
+      "Strengthens skin barrier",
+      "Lightweight and non-sticky",
+      "Good for sensitive skin"
+    ],
+    "keyIngredients": ["Centella Asiatica Extract", "Organic Soothing Complex"],
+    "howToUse": [
+      "Apply after cleansing and toning.",
+      "Massage gently until absorbed.",
+      "Use morning and night under sunscreen."
+    ],
+    "additionalInfo": {
+      "texture": "Light cream",
+      "scent": "Mild or fragrance-free",
+      "madeIn": "Korea"
+    }
+  },
+
+  {
+    "id": 8,
+    "slug": "purito-post-acne-panthenol-cream",
+    "name": "PURITO Panthenol 10% Post-Acne Cream",
+    "brand": "Purito",
+    "category": "HYDRATING MOISTURIZERS",
+    "tags": ["hydration", "gentle", "dermatologist", "vegan"],
+    "price": {
+      "currency": "USD",
+      "current": 18.0,
+      "original": null
+    },
+    "rating": 4.5,
+    "reviewsCount": 10000,
+    "skinType": "All Skin Types",
+    "images": {
+      "primary": "https://m.media-amazon.com/images/I/61examplePU1.jpg",
+      "secondary": "https://m.media-amazon.com/images/I/61examplePU2.jpg",
+      "gallery": [
+        "https://m.media-amazon.com/images/I/61examplePU1.jpg",
+        "https://m.media-amazon.com/images/I/61examplePU2.jpg",
+        "https://m.media-amazon.com/images/I/51examplePU3.jpg",
+        "https://m.media-amazon.com/images/I/71examplePU4.jpg"
+      ]
+    },
+    "description": "A post-acne recovery moisturizer with 10% panthenol to soothe blemish marks, strengthen the skin barrier, and enhance natural glow. Silicone-free, non-comedogenic, fragrance-free, and vegan, making it suitable for sensitive or acne-prone skin. It hydrates and helps skin look smoother and more even. :contentReference[oaicite:2]{index=2}",
+    "benefits": [
+      "Hydrates and soothes post-acne marks",
+      "Strengthens skin barrier",
+      "Non-comedogenic formula",
+      "Vegan and fragrance-free"
+    ],
+    "keyIngredients": ["Panthenol 10%", "Niacinamide", "Bamboo Extract"],
+    "howToUse": [
+      "Apply as final step in skincare routine.",
+      "Pat gently until absorbed.",
+      "Use morning and night."
+    ],
+    "additionalInfo": {
+      "texture": "Cream",
+      "fragranceFree": true,
+      "veganCertified": true,
+      "madeIn": "Korea"
+    }
+  },
+
+  {
+    "id": 9,
+    "slug": "cosrx-low-ph-good-morning-gel-cleanser",
+    "name": "COSRX Low pH Good Morning Gel Cleanser",
+    "brand": "COSRX",
+    "category": "MAKEUP REMOVERS",
+    "tags": ["gentle", "hydration", "dermatologist"],
+    "price": {
+      "currency": "USD",
+      "current": 14.0,
+      "original": null
+    },
+    "rating": 4.5,
+    "reviewsCount": 10000,
+    "skinType": "All Skin Types",
+    "images": {
+      "primary": "https://m.media-amazon.com/images/I/61exampleCO1.jpg",
+      "secondary": "https://m.media-amazon.com/images/I/61exampleCO2.jpg",
+      "gallery": [
+        "https://m.media-amazon.com/images/I/61exampleCO1.jpg",
+        "https://m.media-amazon.com/images/I/61exampleCO2.jpg",
+        "https://m.media-amazon.com/images/I/51exampleCO3.jpg",
+        "https://m.media-amazon.com/images/I/71exampleCO4.jpg"
+      ]
+    },
+    "description": "A low pH gel cleanser formulated to gently remove impurities while keeping the skin’s natural moisture balanced. It contains mild surfactants and botanical extracts to soothe, leaving skin fresh without dryness. Suitable for daily use on all skin types. :contentReference[oaicite:3]{index=3}",
+    "benefits": [
+      "Balances skin pH",
+      "Removes impurities without stripping",
+      "Soothes sensitive skin",
+      "Daily gentle cleanse"
+    ],
+    "keyIngredients": [
+      "Betaine Salicylate",
+      "Tea Tree Leaf Oil",
+      "Botanical Extracts"
+    ],
+    "howToUse": [
+      "Use morning and night.",
+      "Lather with water and massage onto face.",
+      "Rinse thoroughly."
+    ],
+    "additionalInfo": {
+      "texture": "Gel cleanser",
+      "scent": "Unscented",
+      "madeIn": "Korea"
+    }
+  },
+  {
+  "id": 10,
+  "slug": "cerave-moisturizing-cream-daily",
+  "name": "CeraVe Moisturizing Cream Daily Moisturizer",
+  "brand": "CeraVe",
+  "category": "HYDRATING MOISTURIZERS",
+  "tags": ["hydration", "dermatologist", "gentle", "non-comedogenic"],
+  "price": {
+    "currency": "USD",
+    "current": 19.99,
+    "original": 24.99
+  },
+  "rating": 4.8,
+  "reviewsCount": 96000,
+  "skinType": "Dry to Very Dry Skin",
+  "images": {
+    "primary": "https://m.media-amazon.com/images/I/81exampleCV1.jpg",
+    "secondary": "https://m.media-amazon.com/images/I/71exampleCV2.jpg",
+    "gallery": [
+      "https://m.media-amazon.com/images/I/81exampleCV1.jpg",
+      "https://m.media-amazon.com/images/I/71exampleCV2.jpg",
+      "https://m.media-amazon.com/images/I/61exampleCV3.jpg",
+      "https://m.media-amazon.com/images/I/71exampleCV4.jpg"
+    ]
+  },
+  "description": "CeraVe Moisturizing Cream is a rich, non-greasy daily moisturizer that provides 24-hour hydration and helps restore the protective skin barrier with essential ceramides and hyaluronic acid. Developed with dermatologists, this fragrance-free formula is suitable for dry to very dry skin on both face and body.",
+  "benefits": [
+    "24-hour hydration",
+    "Restores protective skin barrier",
+    "Non-greasy and fast-absorbing",
+    "Fragrance-free and non-irritating"
+  ],
+  "keyIngredients": [
+    "Ceramides 1, 3, 6-II",
+    "Hyaluronic Acid",
+    "Glycerin",
+    "MVE Delivery Technology"
+  ],
+  "howToUse": [
+    "Apply liberally to the face and body as often as needed.",
+    "Use morning and night or whenever skin feels dry.",
+    "Gently massage until fully absorbed."
+  ],
+  "additionalInfo": {
+    "texture": "Rich cream",
+    "fragranceFree": true,
+    "nonComedogenic": true,
+    "eczemaFriendly": true,
+    "madeIn": "USA"
+  }
+}
+
+]
